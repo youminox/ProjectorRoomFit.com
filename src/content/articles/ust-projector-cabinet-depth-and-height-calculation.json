@@ -1,0 +1,133 @@
+{
+  "id": "prf-0377",
+  "type": "informational",
+  "cluster": "ultra-short-throw-ust",
+  "slug": "ust-projector-cabinet-depth-and-height-calculation",
+  "title": "UST Projector Cabinet Depth & Height Calculation Guide",
+  "metaDescription": "Educational UST clearance, credenza depth, and installation guide for \"ust projector cabinet depth and height calculation\". Includes exact throw-distance charts, wall-width math, and room-fit checklists.",
+  "primaryKeyword": "ust projector cabinet depth and height calculation",
+  "searchIntentSummary": "Educational UST clearance, credenza depth, and installation guide for \"ust projector cabinet depth and height calculation\".",
+  "directAnswer": "To answer \"ust projector cabinet depth and height calculation\" accurately: measure from the front projector lens glass to your screen wall, divide that distance by your projector's throw ratio, and verify that the resulting 16:9 image width (diagonal × 0.8716) and height (diagonal × 0.4903) clear your wall width, outlets, and seating sightlines before ordering.",
+  "targetTransactionalSlug": "best-ultra-short-throw-laser-projector-for-100-inch-screen",
+  "relatedSlugs": [
+    "best-ultra-short-throw-laser-projector-for-100-inch-screen",
+    "best-ust-projector-90-inch-4-inch-wall-clearance-shallow-credenza",
+    "best-ust-projector-90-inch-4-inch-wall-clearance-bright-living-room"
+  ],
+  "amazonProductFocus": "ultra short throw laser projector credenza",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "wordCount": 971,
+  "sections": [
+    {
+      "heading": "Exact Room Math Behind UST Projector Cabinet Depth & Height Calculation Guide",
+      "paragraphs": [
+        "When shoppers ask \"ust projector cabinet depth and height calculation\", the most expensive mistake is relying on room length instead of true lens-to-wall throw distance. Every projector chassis occupies 10 to 16 inches of depth, and rear HDMI or power plugs require another 2 to 3 inches of clearance. Subtracting that hardware footprint from a 10-foot bedroom or 12-foot living room immediately changes which throw ratios can hit a 100-inch or 120-inch screen.",
+        "The governing optical formula is straightforward: Image Width = Throw Distance ÷ Throw Ratio. For a standard 16:9 widescreen aspect ratio, a 100-inch diagonal screen measures 87.2 inches wide by 49.0 inches tall. If your lens sits 9 feet (108 inches) from the screen, dividing 108 by 87.2 yields 1.238—meaning any projector with a throw ratio of 1.24:1 or lower will deliver a full 100-inch picture without touching digital zoom."
+      ],
+      "table": {
+        "headers": [
+          "Target Diagonal (16:9)",
+          "Image Width",
+          "Image Height",
+          "Distance @ 0.80:1 (Short)",
+          "Distance @ 1.20:1 (Standard)",
+          "Distance @ 1.50:1 (Long)"
+        ],
+        "rows": [
+          [
+            "80 inches",
+            "69.7 in (5.8 ft)",
+            "39.2 in",
+            "4.6 ft",
+            "7.0 ft",
+            "8.7 ft"
+          ],
+          [
+            "92 inches",
+            "80.2 in (6.7 ft)",
+            "45.1 in",
+            "5.3 ft",
+            "8.0 ft",
+            "10.0 ft"
+          ],
+          [
+            "100 inches",
+            "87.2 in (7.3 ft)",
+            "49.0 in",
+            "5.8 ft",
+            "8.7 ft",
+            "10.9 ft"
+          ],
+          [
+            "110 inches",
+            "95.9 in (8.0 ft)",
+            "53.9 in",
+            "6.4 ft",
+            "9.6 ft",
+            "12.0 ft"
+          ],
+          [
+            "120 inches",
+            "104.6 in (8.7 ft)",
+            "58.8 in",
+            "7.0 ft",
+            "10.5 ft",
+            "13.1 ft"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Step-by-Step Wall Width & Ceiling Height Verification",
+      "paragraphs": [
+        "Hitting the diagonal target is only half of the room-fit equation; the wall itself must accommodate the active screen area plus frame bezels and speaker placement. Fixed-frame screens add 2 to 4 inches of black velvet border on all four sides, so a 100-inch screen actually needs roughly 92 inches of clear horizontal drywall.",
+        "Vertical clearance matters just as much. For comfortable neck ergonomics, the bottom edge of a 100-inch screen should sit 24 to 32 inches above the floor. On an 8-foot (96-inch) ceiling, a 49-inch-tall screen mounted at 28 inches leaves only 19 inches above the top bezel—which directly dictates your ceiling mount drop pole length and projector vertical offset."
+      ],
+      "bullets": [
+        "Measure wall-to-wall depth and subtract 14–18 inches for chassis + rear HDMI clearance.",
+        "Confirm horizontal wall width clears 87.2 inches (100\") or 104.6 inches (120\") plus bezel.",
+        "Check vertical offset specs so you never tilt the projector and rely on digital keystone.",
+        "Verify seating distance falls between 1.2x and 1.6x screen width (8.7–11.6 ft for 100\")."
+      ]
+    },
+    {
+      "heading": "How Optical Zoom, Lens Shift & Keystone Affect Your Fit",
+      "paragraphs": [
+        "Fixed-lens portable and lifestyle projectors (common 1.20:1 throw) force you to place the stand at one exact inch-accurate distance to fill a framed screen. By contrast, a projector with a 1.3x or 1.6x optical zoom gives you several feet of mounting tolerance on a ceiling joist or bookshelf without sacrificing a single native pixel.",
+        "Digital keystone correction should always be treated as a last resort. Tilting a projector upward and squaring the trapezoid digitally forces the scaler to discard 15% to 35% of active pixels while projecting a faint gray light border outside your screen frame. Mechanical lens shift or matching the throw ratio to your room prevents this degradation completely."
+      ]
+    },
+    {
+      "heading": "Brightness, Screen Gain & Room Light Trade-Offs",
+      "paragraphs": [
+        "Throw distance also governs perceived image brightness. Because light spreads across the square of the image area, jumping from an 80-inch screen to a 120-inch screen more than doubles the surface area (from 2,732 sq in to 6,151 sq in), cutting foot-lamberts by over 55% for the exact same projector.",
+        "In light-controlled basements, 1,800 to 2,500 ANSI lumens on a 1.1 gain matte white screen delivers rich contrast. In living rooms with daytime window glare, step up to 3,000+ ANSI lumens paired with an Ambient Light Rejecting (ALR) or Ceiling Light Rejecting (CLR) screen so dark scenes stay punchy instead of washing out."
+      ]
+    },
+    {
+      "heading": "Common Room-Fit Mistakes That Cause Expensive Returns",
+      "paragraphs": [
+        "The #1 return trigger is buying a 1.50:1 long-throw projector for a 9-foot bedroom and discovering the maximum possible image is barely 70 inches diagonal. The #2 mistake is ordering a 120-inch fixed screen before realizing a closet door, wall sconce, or thermostat intrudes 6 inches into the projection zone.",
+        "Before clicking buy, run your exact numbers in our interactive Throw Calculator and cross-check our recommended hub guide on best ultra short throw laser projector for 100 inch screen. You can also explore related guides in this cluster: Best Ultra Short Throw (UST) Laser Projectors for a 100-Inch Screen; Best UST Laser Projectors for 90\" (4 inch\" Clearance • Shallow Credenza); Best UST Laser Projectors for 90\" (4 inch\" Clearance • Bright Living Room)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the fastest way to verify \"ust projector cabinet depth and height calculation\"?",
+      "answer": "Measure your lens-to-wall distance in inches, divide by your candidate projector's minimum and maximum throw ratio, and multiply the resulting image width by 1.147 for a 16:9 diagonal. Or enter both numbers into our home-page Throw Ratio Calculator."
+    },
+    {
+      "question": "How much extra space do I need behind the projector?",
+      "answer": "Reserve 12 to 16 inches for the projector body and another 2 to 4 inches for power cords and right-angle HDMI plugs—unless you choose an Ultra Short Throw (UST) laser model placed beneath the screen."
+    },
+    {
+      "question": "Should I buy the projector or the screen first?",
+      "answer": "Always finalize your projector's throw ratio and exact mounting spot first, verify the achievable diagonal on your bare wall, and then order the matching fixed-frame or motorized screen size."
+    }
+  ]
+}
