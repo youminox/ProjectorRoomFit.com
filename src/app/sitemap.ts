@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms-of-service/",
     "/legal-notice/",
     "/contact/",
+    "/carlos-eden-lingan-borja/",
   ].map((p) => ({
     url: `${SITE_URL}${p}`,
     lastModified: new Date(),

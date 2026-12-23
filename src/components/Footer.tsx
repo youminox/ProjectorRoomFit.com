@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN } from "@/lib/site";
+import { CLUSTERS, SITE_DOMAIN } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -16,8 +16,15 @@ export default function Footer() {
             <p className="mt-3 text-xs leading-relaxed text-[#a8a298]">
               Throw-ratio math, wall-width verification, and room-fit projector & screen buying guides so you never buy an incompatible setup.
             </p>
-            <p className="mt-3 text-xs text-[#8f897e]">
-              Operated by {LEGAL_OWNER.name} ({LEGAL_OWNER.location})
+            <p className="mt-3 text-xs leading-relaxed text-[#a8a298]">
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-[#f5b747] underline decoration-[#f5b747]/50 underline-offset-2 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
             </p>
           </div>
 
